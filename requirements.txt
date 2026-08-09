@@ -1,0 +1,7 @@
+mcp
+fastmcp
+PyMuPDF
+python-docx
+openpyxl
+pandas
+python-pptx
