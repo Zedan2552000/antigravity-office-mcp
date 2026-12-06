@@ -22,3 +22,8 @@ var/
 .venv
 venv/
 ENV/
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+*.png

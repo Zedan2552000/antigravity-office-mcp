@@ -1,7 +1,10 @@
-mcp
-fastmcp
-PyMuPDF
-python-docx
-openpyxl
-pandas
-python-pptx
+mcp>=1.0.0
+PyMuPDF>=1.24.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+pandas>=2.0.0
+python-pptx>=0.6.23
+pywin32>=306; sys_platform == "win32"
+mss>=9.0.0; sys_platform == "win32"
+pillow>=10.0.0
+pyautogui>=0.9.54; sys_platform == "win32"
